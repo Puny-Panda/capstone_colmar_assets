@@ -1,6 +1,7 @@
 :root {
     --dark-gray: #4a4a4a;
-    --light-gray: #9b9b9b
+    --light-gray: #9b9b9b;
+    --bg-gray: #d8d8d8
 }
 
 html {
@@ -8,13 +9,44 @@ html {
     font-size: 16px;
 }
 
+/* Header formatting*/
+header{
+    display: flex;
+    padding: 0 24px;
+    height: 64px;
+    align-content: center;
+    justify-content: space-between;
+
+}
+
+header nav {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+
+}
+
+header ul {
+    display: inline-flex;
+    list-style-type: none;
+}
+
+header li {
+    padding-left: 1rem;
+}
+
+header a {
+    text-decoration: none;
+}
 
 #logo {
     display: inline-flex;
+    max-width: 50%;
     color: var(--dark-gray);
     font-size: 1.5rem;
     text-transform: uppercase;
     justify-content: center;
+    align-items: center;
 }
 
 #logo #gray {
@@ -22,3 +54,14 @@ html {
 }
 
 #logo img {height: 2rem;}
+
+/* Section 1: something new */
+#something-new {
+    background-color: var(--bg-gray);
+}
+
+#something-new figure {
+    padding: 32px 24px;
+}
+
+#something-new img {width: 60%}
