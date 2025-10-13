@@ -11,9 +11,14 @@ html {
     font-size: 16px;
 }
 
+body {
+    color: var(--dark-gray);
+}
+
 h1 {
     font-size: 2rem;
     font-weight: 700;
+    color: var(--dark-gray);
 }
 
 h2 {
@@ -75,8 +80,6 @@ header a {
 #something-new {
     display: flex;
     background-color: var(--bg-gray);
-    color: var(--dark-gray);
-    ;
 }
 
 #something-new figure {
@@ -162,7 +165,7 @@ a.button {
     align-content: center;
 }
 
-.selcard-text p, h2, a{
+.selcard-text p, .selcard-text h2,.selcard-text a{
     padding-left: 16px;
 }
 
@@ -177,4 +180,46 @@ a.button {
 
 .select-card:hover {
     background-color: var(--bg-gray);
+}
+
+
+/* Secton 3: Start learning */
+
+#start-learning {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--bg-gray);
+    padding: 32px 0 16px 0;
+}
+
+#start-learning-cards {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 32px 56px 32px 56px;
+
+}
+
+.learning-card {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    background-color: var(--bg-white);
+    margin: 0px 16px 32px 16px;
+    max-width: 570px;
+}
+
+.learning-card img {
+    flex: 1;
+    min-width: 100%;
+}
+
+.start-learning-text {
+    padding: 16px;
+}
+
+.caps {
+    display: block;
+    text-transform: uppercase;
+    padding: 8px 0 8px 0;
 }
