@@ -18,14 +18,14 @@
 <body>
     <header>
         <div id="logo">
-            <img src="resources\media\images\ic-logo.svg" alt=""/>colmar<span id="gray">academy</span>
+            <img src="resources\media\images\ic-logo.svg" alt=""/><span id="logo-txt">colmar<span id="gray">academy</span></span>
         </div>
         <nav>
             <ul>
-                <li><a href="#">On campus</a></li>
-                <li><a href="#">Online</a></li>
-                <li><a href="#">For companies</a></li>
-                <li><a href="#">Sign in</a></li>
+                <li><a class="nav-txt" href="#">On campus</a><a  class="nav-pic" href="#"><img src="resources/media/images/ic-on-campus.svg" alt="On campus"></a></li>
+                <li><a class="nav-txt" href="#">Online </a><a class="nav-pic" href="#"><img src="resources/media/images/ic-online.svg" alt="Online"></a></li>
+                <li><a class="nav-txt" href="#">For companies</a></li>
+                <li><a class="nav-txt" href="#">Sign in<a class="nav-pic" href="#"><img src="resources/media/images/ic-login.svg" alt="sign in"></a></li>
             </ul>
         </nav>
     </header>
@@ -44,6 +44,7 @@
 
     <!-- Section 2: It doesn't hurt to keeo parcticing -->
     <div id="it-doesnt-hurt">
+        <!-- Left side -->
         <div id="sec2-left">
             <figure>
                 <img src="resources/media/images/information-main.jpg" alt="Man reading a book"/>
@@ -56,10 +57,11 @@
                         urna. Phasellus sed consequat ex. Etiam eget magna laoreet, efficitur dolor consequat, tristique ligula."
                     </blockquote>
                 </div>
-
                 <cite>Emanuel, Sr Strategist at Hiring.com</cite>
             </div>
         </div>
+
+        <!-- Right side -->
         <div id="sec2-right">
             <div class="select-card">
                 <!-- Orientation data -->
@@ -153,6 +155,51 @@
             </div>
         </div>
     </div>
+
+    <!-- Section 4: Thesis exhibit   -->
+    <div id="thesis">
+        <h1>Thesis exhibit</h1>
+        <div id="thesis-content">
+            <div id="thesis-left">
+                <video controls>
+                    <source src="resources/media/videos/thesis.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <h2>Reimagine urban</h2>
+                <p>"Curabitur vitae libero in ipsum porttitor consequat. Aliquam et commodo lectus, nec consequat neque. Sed non accumsan
+                urna. Phasellus sed consequat ex. Etiam eget magna laoreet, efficitur dolor consequat, tristique ligula."</p>
+            </div>
+            <div id="thesis-right">
+                <div class="select-card">
+                    <figure>
+                        <img src="resources/media/images/thesis-fisma.jpg" alt=""/>
+                    </figure>
+                    <div class="selcard-text">
+                        <h2>Fisma: Design and Prototype</h2>
+                        <p>Designer showcase of new prototype product</p>
+                    </div>
+                </div>
+                <div class="select-card">
+                    <figure>
+                        <img src="resources/media/images/thesis-now-and-then.jpg" alt=""/>
+                    </figure>
+                    <div class="selcard-text">
+                        <h2>Now and then</h2>
+                        <p>Research study about New York</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- The footer -->
+    <footer>
+        <span id="copyright">&copy; 2016 Colmar Academy. All rights reserved</span>
+        <ul>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Privacy</a></li>
+        </ul>
+    </footer>
 </body>
 
 
