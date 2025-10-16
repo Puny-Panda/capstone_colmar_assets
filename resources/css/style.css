@@ -84,11 +84,9 @@ header nav {
 header ul {
     display: inline-flex;
     list-style-type: none;
+    gap: 1rem;
 }
 
-header li {
-    padding-left: 1rem;
-}
 
 header a {
     text-decoration: none;
@@ -185,14 +183,6 @@ a.button {
 .selcard-text p, .selcard-text h2,.selcard-text a{
     padding-left: 16px;
 }
-
-/* .select-card p {
-    padding-top: 8px;
-    padding-bottom: 8px;
-} */
-
-
-/* Secton 3: Start learning */
 
 #start-learning {
     display: flex;
@@ -294,23 +284,90 @@ footer li {
 
 footer a {color: var(--dark-gray)}
 
-/* hide icons for large screen - w > 810px */
-@media only screen and (min-width:810px) {
+/* hide items not needed for large screen - w > 730px */
+@media only screen and (min-width:731px) {
     .nav-pic {
+        display: none;
+    }
+    .select-card .sec2-img-small {
         display: none;
     }
 }
 
-/* For small screens - w < 810px */
-@media only screen and (max-width: 809px) {
+/* For small screens - w ≥ 730px */
+@media only screen and (max-width: 730px) {
     .nav-txt {
+        display: none;
+    }
+
+    .for-companies {
+        display: none;
+    }
+
+    /* Section 1: something new */
+    #something-new {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    #something-new figure {
+        padding: 0;
+    }
+
+    #something-new #content-box {
+        margin: 32px 16px;
+        padding: 0;
+
+
+    }
+
+    #something-new h1 {
+        margin: 0 0 32px 0;
+    }
+
+    #something-new p {
+        margin: 0 0 24px 0;
+    }
+
+    #something-new a.button {
+        margin: 0;
+        background-color: var(--light-gray);
+    }
+
+    /* Section 2 - it doesnt hurt */
+    #sec2-left {
+        display: none;
+    }
+
+    .select-card {
+        flex-direction: column;
+    }
+
+    .select-card .sec2-img-large {
         display: none;
     }
 }
 
 /* For even smaller screens - w < 560px */
 @media only screen and (max-width: 560px) {
-    #logo-txt {
+    #logo {
+        display: none;
+    }
+
+    nav {
+        width: 100%
+    }
+    header ul {
+        min-width: 100%;
+        justify-content: space-around;
+
+    }
+}
+
+/* Hide li element for small screens when the schreen is larger */
+@media only screen and (min-width: 560px) {
+
+    header ul li:first-child {
         display: none;
     }
 }
