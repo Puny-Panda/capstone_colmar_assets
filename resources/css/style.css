@@ -339,8 +339,17 @@ footer a {color: var(--dark-gray)}
         display: none;
     }
 
+    #sec2-right {
+        display: flex;
+        flex-direction: column;
+        padding: 0 0 16px 0 ;
+        gap: 32px;
+    }
+
     .select-card {
         flex-direction: column;
+        flex: 0;
+        border: none;
     }
 
     .select-card .sec2-img-large {
